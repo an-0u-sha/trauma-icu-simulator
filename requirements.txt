@@ -1,0 +1,7 @@
+numpy
+matplotlib
+gymnasium
+stable-baselines3
+duckdb>=1.1
+pandas>=2.2
+pytest

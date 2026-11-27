@@ -1,5 +1,13 @@
-*.json
-*.csv
-*.parquet
+# patient data and anything derived from individual records: never commit
+physionet.org/
 build/
-out/
+*.parquet
+*.csv.gz
+cohort*.json
+models/
+
+results/synthetic/
+figures/synthetic/
+__pycache__/
+.venv/
+.DS_Store
